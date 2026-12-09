@@ -9,7 +9,8 @@
     "worker": "tsx watch src/worker.ts",
     "start": "node dist/app.js",
     "start:worker": "node dist/worker.js",
-    "lint": "eslint src/"
+    "lint": "eslint src/",
+    "seed:demo": "tsx src/scripts/seed-demo-data.ts"
   },
   "dependencies": {
     "@google/genai": "*",
