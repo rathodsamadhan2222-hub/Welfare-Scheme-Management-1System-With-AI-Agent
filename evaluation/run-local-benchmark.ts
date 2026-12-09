@@ -75,7 +75,7 @@ async function main() {
   if (!mongoUri) throw new Error("MONGODB_URI is missing. Add it to apps/backend/.env or the environment.");
 
   const mongoUrl = new URL(mongoUri);
-  const databaseName = decodeURIComponent(mongoUrl.pathname.replace(/^\\//, "").split("/")[0] || "");
+  const databaseName = decodeURIComponent(mongoUrl.pathname.replace(/^\//, "").split("/")[0] || "");
   if (!/(test|sandbox|demo)/i.test(databaseName)) {
     throw new Error("Safety stop: database name must contain 'test', 'sandbox', or 'demo'. Current database name: " + (databaseName || "(empty)"));
   }
