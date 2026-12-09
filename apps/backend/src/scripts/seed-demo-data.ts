@@ -7,7 +7,7 @@ import { UserModel } from "../database/mongo/models/user.model";
 import { ProfileModel } from "../database/mongo/models/profile.model";
 import { SchemeModel } from "../database/mongo/models/scheme.model";
 
-const repositoryRoot = path.resolve(__dirname, "../../..");
+const repositoryRoot = path.resolve(__dirname, "../../../..");
 dotenv.config({ path: path.join(repositoryRoot, "apps/backend/.env") });
 
 function readJson(filePath: string): any {
