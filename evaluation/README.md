@@ -42,7 +42,7 @@ For each question:
 - Precision@5 = relevant returned scheme IDs in the first five / 5.
 - Recall@5 = relevant returned scheme IDs in the first five / all expected relevant scheme IDs.
 
-The scorer computes the macro-average over all recorded question/repetition pairs. It also reports mean measured processing duration in seconds. A manual 1–5 correctness rating is intentionally left blank because a human reviewer must score generated answers using the rating rubric in the report.
+The scorer computes the macro-average over all recorded question/repetition pairs. It also reports mean measured duration in seconds. A manual 1–5 correctness rating is intentionally left blank because a human reviewer must score generated answers using the rating rubric in the report.
 
 For a fair comparison, use the same catalogue, questions, profiles and reviewer-approved labels for all methods. Rule-based filtering has no ranking stage. The runner uses a deterministic alphabetic input order before filtering, making its top five reproducible; state this ordering in the evaluation protocol.
 
