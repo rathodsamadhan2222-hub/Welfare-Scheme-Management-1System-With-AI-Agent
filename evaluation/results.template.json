@@ -1,0 +1,263 @@
+{
+  "note": "Replace each null retrievedSchemeIds with the actual ordered top-five scheme IDs returned by the method. Record real elapsed milliseconds. Do not use assumed or fabricated results.",
+  "methods": {
+    "keyword_search": [
+      {
+        "caseId": "Q01",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q02",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q03",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q04",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q05",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q06",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q07",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q08",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q09",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q10",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q11",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q12",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      }
+    ],
+    "rule_based_filtering": [
+      {
+        "caseId": "Q01",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q02",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q03",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q04",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q05",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q06",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q07",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q08",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q09",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q10",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q11",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q12",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      }
+    ],
+    "proposed_system": [
+      {
+        "caseId": "Q01",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q02",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q03",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q04",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q05",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q06",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q07",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q08",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q09",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q10",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q11",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      },
+      {
+        "caseId": "Q12",
+        "retrievedSchemeIds": null,
+        "totalResponseTimeMs": null,
+        "timeToFirstTokenMs": null,
+        "manualCorrectness": null
+      }
+    ]
+  }
+}
