@@ -53,3 +53,26 @@ node evaluation/score-results.mjs evaluation/results.generated.json
 ```
 
 The scorer does not run the application or call an AI provider. It only evaluates the IDs and timings recorded by the benchmark runner or supplied manually.
+
+
+## Seed demo records into the application
+
+The backend provides a safe seeder to add all 50 catalogue schemes and 7 fictional citizen users with corresponding profiles:
+
+\`\`\`powershell
+$env:DEMO_SEED_CONFIRM = "YES"
+npm --prefix apps/backend run seed:demo
+\`\`\`
+
+Before running it, configure \`MONGODB_URI\` in \`apps/backend/.env\` to a disposable database whose name contains \`demo\`, \`test\` or \`sandbox\`. The script refuses other database names, uses stable IDs, and upserts records without deleting collections. It creates sample schemes, citizen users and profiles; it does not create real contact data. Phone numbers and PIN codes are placeholders. The seven login emails use the reserved \`.test\` domain and the current project login controller's email-only flow. Do not enable this seeder on a public or production deployment.
+
+Demo account emails:
+- \`demo.farmer@welfare-demo.test\`
+- \`demo.woman@welfare-demo.test\`
+- \`demo.student@welfare-demo.test\`
+- \`demo.entrepreneur@welfare-demo.test\`
+- \`demo.senior@welfare-demo.test\`
+- \`demo.homemaker@welfare-demo.test\`
+- \`demo.laborer@welfare-demo.test\`
+
+The current login service accepts an email and issues tokens without validating a password. These demo identities are therefore only for a private local environment; this behavior should be fixed before public deployment.
