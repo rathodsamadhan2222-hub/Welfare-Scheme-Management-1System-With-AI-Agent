@@ -128,7 +128,7 @@ export class Profile {
     district: string;
     taluka?: string;
     village?: string;
-    rularOrUrban: "rular" | "urban";
+    ruralOrUrban: "rural" | "urban";
   } {
     return {
       country: this.snapshot.country,
@@ -136,7 +136,7 @@ export class Profile {
       district: this.snapshot.district,
       taluka: this.snapshot.taluka,
       village: this.snapshot.village,
-      rularOrUrban: this.snapshot.areaType === 'RURAL' ? 'rular' : 'urban'
+      ruralOrUrban: this.snapshot.areaType === 'RURAL' ? 'rural' : 'urban'
     };
   }
 
