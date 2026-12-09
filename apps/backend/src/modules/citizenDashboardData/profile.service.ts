@@ -33,9 +33,9 @@ function normalizeLocation(raw: any): LocationType {
     taluka: raw?.taluka,
     village: raw?.village,
     areaType:
-      raw?.ruralOrUrban === 'rural'
+      (raw?.ruralOrUrban === 'rural' || raw?.rularOrUrban === 'rural' || raw?.rularOrUrban === 'rular')
         ? 'rural'
-        : raw?.ruralOrUrban === 'urban'
+        : (raw?.ruralOrUrban === 'urban' || raw?.rularOrUrban === 'urban')
         ? 'urban'
         : undefined,
   };
