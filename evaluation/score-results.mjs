@@ -49,7 +49,8 @@ for (const methodName of methodNames) {
   const firstTokenTimes = [];
   const correctnessValues = [];
   const invalidIds = [];
-  let scoredCases = 0;
+  let scoredRuns = 0;
+  const scoredCaseIds = new Set();
 
   for (const row of rows) {
     const testCase = casesById.get(row.caseId);
@@ -76,7 +77,8 @@ for (const methodName of methodNames) {
 
       precisionValues.push(hits / 5);
       recallValues.push(expectedSet.size ? hits / expectedSet.size : 0);
-      scoredCases += 1;
+      scoredRuns += 1;
+      scoredCaseIds.add(row.caseId);
 
       if (Number.isFinite(run.totalResponseTimeMs) && run.totalResponseTimeMs >= 0) {
         totalTimes.push(run.totalResponseTimeMs);
@@ -91,12 +93,13 @@ for (const methodName of methodNames) {
   }
 
   output.methods[methodName] = {
-    scoredCases,
+    scoredCases: scoredCaseIds.size,
+    scoredRuns,
     totalCases: fixture.cases.length,
-    coveragePercent: Number((scoredCases / fixture.cases.length * 100).toFixed(2)),
+    coveragePercent: Number((scoredCaseIds.size / fixture.cases.length * 100).toFixed(2)),
     precisionAt5: mean(precisionValues) === null ? null : Number(mean(precisionValues).toFixed(4)),
     recallAt5: mean(recallValues) === null ? null : Number(mean(recallValues).toFixed(4)),
-    averageResponseTimeSeconds: mean(totalTimes) === null ? null : Number((mean(totalTimes) / 1000).toFixed(3)),
+    averageMeasuredDurationSeconds: mean(totalTimes) === null ? null : Number((mean(totalTimes) / 1000).toFixed(3)),
     averageTimeToFirstTokenSeconds: mean(firstTokenTimes) === null ? null : Number((mean(firstTokenTimes) / 1000).toFixed(3)),
     averageManualCorrectness: mean(correctnessValues) === null ? null : Number(mean(correctnessValues).toFixed(2)),
     invalidSchemeIds: [...new Set(invalidIds)],
