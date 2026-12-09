@@ -7,7 +7,7 @@ import { UserModel } from "../database/mongo/models/user.model";
 import { ProfileModel } from "../database/mongo/models/profile.model";
 import { SchemeModel } from "../database/mongo/models/scheme.model";
 
-const repositoryRoot = path.resolve(process.cwd(), "../..");
+const repositoryRoot = path.resolve(__dirname, "../../..");
 dotenv.config({ path: path.join(repositoryRoot, "apps/backend/.env") });
 
 function readJson(filePath: string): any {
@@ -126,7 +126,7 @@ async function main(): Promise<void> {
 
       const profileResult = await ProfileModel.updateOne(
         { userId },
-        { $set: profileFields, $setOnInsert: { userId } },
+        { $set: profileFields },
         { upsert: true, runValidators: true },
       );
 
