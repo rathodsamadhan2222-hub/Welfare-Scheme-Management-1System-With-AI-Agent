@@ -1,0 +1,82 @@
+{
+  "note": "Fictional demo-only account mappings. The .test email domain is reserved for testing; phone and PIN values are placeholders, not contact/address data.",
+  "accounts": [
+    {
+      "profileId": "P01",
+      "email": "demo.farmer@welfare-demo.test",
+      "username": "demo-farmer",
+      "firstName": "Demo",
+      "lastName": "Farmer",
+      "dateOfBirth": "1984-06-15",
+      "mobileNumber": "0000000001",
+      "pincode": "000000",
+      "bplStatus": true
+    },
+    {
+      "profileId": "P02",
+      "email": "demo.woman@welfare-demo.test",
+      "username": "demo-woman",
+      "firstName": "Demo",
+      "lastName": "Woman",
+      "dateOfBirth": "1994-10-14",
+      "mobileNumber": "0000000002",
+      "pincode": "000000",
+      "bplStatus": true
+    },
+    {
+      "profileId": "P03",
+      "email": "demo.student@welfare-demo.test",
+      "username": "demo-student",
+      "firstName": "Demo",
+      "lastName": "Student",
+      "dateOfBirth": "2005-03-22",
+      "mobileNumber": "0000000003",
+      "pincode": "000000",
+      "bplStatus": false
+    },
+    {
+      "profileId": "P04",
+      "email": "demo.entrepreneur@welfare-demo.test",
+      "username": "demo-entrepreneur",
+      "firstName": "Demo",
+      "lastName": "Entrepreneur",
+      "dateOfBirth": "1988-05-04",
+      "mobileNumber": "0000000004",
+      "pincode": "000000",
+      "bplStatus": false
+    },
+    {
+      "profileId": "P05",
+      "email": "demo.senior@welfare-demo.test",
+      "username": "demo-senior",
+      "firstName": "Demo",
+      "lastName": "Senior",
+      "dateOfBirth": "1959-04-12",
+      "mobileNumber": "0000000005",
+      "pincode": "000000",
+      "bplStatus": true
+    },
+    {
+      "profileId": "P06",
+      "email": "demo.homemaker@welfare-demo.test",
+      "username": "demo-homemaker",
+      "firstName": "Demo",
+      "lastName": "Homemaker",
+      "dateOfBirth": "1999-06-30",
+      "mobileNumber": "0000000006",
+      "pincode": "000000",
+      "bplStatus": true
+    },
+    {
+      "profileId": "P07",
+      "email": "demo.laborer@welfare-demo.test",
+      "username": "demo-laborer",
+      "firstName": "Demo",
+      "lastName": "Laborer",
+      "dateOfBirth": "1990-08-08",
+      "mobileNumber": "0000000007",
+      "pincode": "000000",
+      "bplStatus": true
+    }
+  ]
+}
