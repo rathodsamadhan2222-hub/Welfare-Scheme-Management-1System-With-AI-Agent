@@ -1,0 +1,245 @@
+{
+  "datasetName": "Synthetic Welfare Scheme Evaluation Dataset",
+  "version": 1,
+  "purpose": "Local demonstration and evaluation-data preparation for the Welfare Scheme Management System.",
+  "disclaimer": "All profiles are fictional and contain no real personal data. The expectedRelevantSchemeIds values are initial illustrative relevance labels derived from the repository's sample scheme catalogue. A knowledgeable reviewer must validate these labels before using any resulting metrics in an academic report. These fixtures are not measured system results.",
+  "profileSchema": "Matches ProfileServiceResponseType consumed by the current recommendation and eligibility services.",
+  "profiles": [
+    {
+      "id": "P01",
+      "description": "Rural small farmer in Maharashtra",
+      "age": 42,
+      "gender": "male",
+      "annualIncome": 180000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Satara",
+        "areaType": "rural"
+      },
+      "employmentStatus": "farmer",
+      "occupationType": "farmer",
+      "casteCategory": "General",
+      "religion": "Hindu"
+    },
+    {
+      "id": "P02",
+      "description": "Urban unemployed woman in Maharashtra",
+      "age": 32,
+      "gender": "female",
+      "annualIncome": 180000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "areaType": "urban"
+      },
+      "employmentStatus": "unemployed",
+      "occupationType": "not employed",
+      "casteCategory": "OBC",
+      "religion": "Hindu"
+    },
+    {
+      "id": "P03",
+      "description": "Urban college student in Maharashtra",
+      "age": 21,
+      "gender": "female",
+      "annualIncome": 80000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "areaType": "urban"
+      },
+      "employmentStatus": "student",
+      "occupationType": "student",
+      "casteCategory": "General",
+      "religion": "Hindu"
+    },
+    {
+      "id": "P04",
+      "description": "Urban small-business owner in Maharashtra",
+      "age": 38,
+      "gender": "male",
+      "annualIncome": 450000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "areaType": "urban"
+      },
+      "employmentStatus": "self_employed",
+      "occupationType": "business_owner",
+      "casteCategory": "General",
+      "religion": "Hindu"
+    },
+    {
+      "id": "P05",
+      "description": "Rural senior citizen in Maharashtra",
+      "age": 67,
+      "gender": "male",
+      "annualIncome": 150000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Kolhapur",
+        "areaType": "rural"
+      },
+      "employmentStatus": "other",
+      "occupationType": "retired",
+      "casteCategory": "General",
+      "religion": "Hindu"
+    },
+    {
+      "id": "P06",
+      "description": "Urban homemaker in Maharashtra from an SC household",
+      "age": 27,
+      "gender": "female",
+      "annualIncome": 200000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "areaType": "urban"
+      },
+      "employmentStatus": "homemaker",
+      "occupationType": "homemaker",
+      "casteCategory": "SC",
+      "religion": "Hindu"
+    },
+    {
+      "id": "P07",
+      "description": "Rural wage laborer in Maharashtra",
+      "age": 36,
+      "gender": "male",
+      "annualIncome": 190000,
+      "location": {
+        "country": "India",
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "areaType": "rural"
+      },
+      "employmentStatus": "laborer",
+      "occupationType": "laborer",
+      "casteCategory": "ST",
+      "religion": "Hindu"
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q01",
+      "profileId": "P01",
+      "query": "I am a small farmer. Which scheme provides annual income support to farmers?",
+      "expectedRelevantSchemeIds": [
+        "scheme_pm_kisan"
+      ],
+      "topic": "farmer income support"
+    },
+    {
+      "id": "Q02",
+      "profileId": "P01",
+      "query": "Which government scheme provides crop insurance against crop loss and natural calamities?",
+      "expectedRelevantSchemeIds": [
+        "scheme_pmfby"
+      ],
+      "topic": "crop insurance"
+    },
+    {
+      "id": "Q03",
+      "profileId": "P02",
+      "query": "What Maharashtra scheme gives monthly financial assistance to eligible women?",
+      "expectedRelevantSchemeIds": [
+        "scheme_ladli_behna_maha"
+      ],
+      "topic": "women financial assistance"
+    },
+    {
+      "id": "Q04",
+      "profileId": "P02",
+      "query": "I live in an urban area and need affordable housing support. Which scheme is relevant?",
+      "expectedRelevantSchemeIds": [
+        "scheme_pmay_urban",
+        "scheme_pmay_urban_2"
+      ],
+      "topic": "urban housing"
+    },
+    {
+      "id": "Q05",
+      "profileId": "P03",
+      "query": "Which schemes provide skill development and apprenticeship training for young people?",
+      "expectedRelevantSchemeIds": [
+        "scheme_pmkvY",
+        "scheme_maha_skill_dev",
+        "scheme_national_apprenticeship"
+      ],
+      "topic": "skill development"
+    },
+    {
+      "id": "Q06",
+      "profileId": "P03",
+      "query": "Where can I access free online courses from school through postgraduate level?",
+      "expectedRelevantSchemeIds": [
+        "scheme_swayam"
+      ],
+      "topic": "online education"
+    },
+    {
+      "id": "Q07",
+      "profileId": "P04",
+      "query": "I run a small business. Which scheme offers collateral-free loans for micro enterprises?",
+      "expectedRelevantSchemeIds": [
+        "scheme_mudra"
+      ],
+      "topic": "micro business loan"
+    },
+    {
+      "id": "Q08",
+      "profileId": "P04",
+      "query": "What government initiatives support startups and technology entrepreneurs with incubation or funding?",
+      "expectedRelevantSchemeIds": [
+        "scheme_startup_india",
+        "scheme_meity_startup"
+      ],
+      "topic": "startup support"
+    },
+    {
+      "id": "Q09",
+      "profileId": "P05",
+      "query": "Which schemes provide a monthly old-age pension to low-income senior citizens in Maharashtra?",
+      "expectedRelevantSchemeIds": [
+        "scheme_indira_gandhi_pension",
+        "scheme_maha_old_age_pension"
+      ],
+      "topic": "old-age pension"
+    },
+    {
+      "id": "Q10",
+      "profileId": "P06",
+      "query": "Which government scheme provides maternity benefit assistance to pregnant and lactating women?",
+      "expectedRelevantSchemeIds": [
+        "scheme_pmmvy"
+      ],
+      "topic": "maternity assistance"
+    },
+    {
+      "id": "Q11",
+      "profileId": "P07",
+      "query": "Which scheme guarantees wage employment for rural households willing to do manual work?",
+      "expectedRelevantSchemeIds": [
+        "scheme_mgnrega",
+        "scheme_mgnrega_2"
+      ],
+      "topic": "rural wage employment"
+    },
+    {
+      "id": "Q12",
+      "profileId": "P06",
+      "query": "Which health insurance schemes cover hospitalization for economically vulnerable SC households?",
+      "expectedRelevantSchemeIds": [
+        "scheme_ayushman_bharat",
+        "scheme_pmjay"
+      ],
+      "topic": "health insurance"
+    }
+  ]
+}
