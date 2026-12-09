@@ -61,29 +61,32 @@ for (const methodName of methodNames) {
     }
     seenCases.add(row.caseId);
 
-    if (!Array.isArray(row.retrievedSchemeIds)) continue;
+    const repeats = Array.isArray(row.runs) ? row.runs : [row];
+    for (const run of repeats) {
+      if (!Array.isArray(run.retrievedSchemeIds)) continue;
 
-    const returned = row.retrievedSchemeIds.slice(0, 5);
-    for (const id of returned) {
-      if (!knownIds.has(id)) invalidIds.push(id);
-    }
+      const returned = run.retrievedSchemeIds.slice(0, 5);
+      for (const id of returned) {
+        if (!knownIds.has(id)) invalidIds.push(id);
+      }
 
-    const returnedSet = new Set(returned);
-    const expectedSet = new Set(testCase.expectedRelevantSchemeIds);
-    const hits = [...returnedSet].filter((id) => expectedSet.has(id)).length;
+      const returnedSet = new Set(returned);
+      const expectedSet = new Set(testCase.expectedRelevantSchemeIds);
+      const hits = [...returnedSet].filter((id) => expectedSet.has(id)).length;
 
-    precisionValues.push(hits / 5);
-    recallValues.push(expectedSet.size ? hits / expectedSet.size : 0);
-    scoredCases += 1;
+      precisionValues.push(hits / 5);
+      recallValues.push(expectedSet.size ? hits / expectedSet.size : 0);
+      scoredCases += 1;
 
-    if (Number.isFinite(row.totalResponseTimeMs) && row.totalResponseTimeMs >= 0) {
-      totalTimes.push(row.totalResponseTimeMs);
-    }
-    if (Number.isFinite(row.timeToFirstTokenMs) && row.timeToFirstTokenMs >= 0) {
-      firstTokenTimes.push(row.timeToFirstTokenMs);
-    }
-    if (Number.isFinite(row.manualCorrectness) && row.manualCorrectness >= 1 && row.manualCorrectness <= 5) {
-      correctnessValues.push(row.manualCorrectness);
+      if (Number.isFinite(run.totalResponseTimeMs) && run.totalResponseTimeMs >= 0) {
+        totalTimes.push(run.totalResponseTimeMs);
+      }
+      if (Number.isFinite(run.timeToFirstTokenMs) && run.timeToFirstTokenMs >= 0) {
+        firstTokenTimes.push(run.timeToFirstTokenMs);
+      }
+      if (Number.isFinite(run.manualCorrectness) && run.manualCorrectness >= 1 && run.manualCorrectness <= 5) {
+        correctnessValues.push(run.manualCorrectness);
+      }
     }
   }
 
